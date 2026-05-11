@@ -186,7 +186,7 @@ def main():
     # 2. Process each pair
     all_frames = []
 
-    print("\n[3] Processing pairs …")
+    print("\n[3] Processing pairs ...")
     for (label, session), sensors in sorted(catalogue.items()):
         tag = f"{label} / session {session}"
         print(f"\n  >> {tag}")
